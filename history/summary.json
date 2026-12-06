@@ -93,7 +93,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/cloud.wicloz.rocks.ico",
     "slug": "nextcloud",
     "status": "up",
-    "uptime": "98.98%",
+    "uptime": "98.99%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -438,7 +438,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/git.wicloz.rocks.ico",
     "slug": "gitea",
     "status": "up",
-    "uptime": "96.24%",
+    "uptime": "96.25%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -709,10 +709,10 @@
     "url": "peamail.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.11%",
-    "uptimeDay": "61.63%",
-    "uptimeWeek": "74.97%",
+    "uptimeDay": "61.56%",
+    "uptimeWeek": "74.96%",
     "uptimeMonth": "86.74%",
     "uptimeYear": "98.59%",
     "time": 118,
@@ -741,7 +741,7 @@
       "2026-12-02": 1032,
       "2026-12-01": 119,
       "2026-12-05": 287,
-      "2026-12-06": 553
+      "2026-12-06": 554
     }
   },
   {
