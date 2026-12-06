@@ -597,7 +597,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/myadmin.wicloz.rocks.ico",
     "slug": "php-my-admin",
     "status": "up",
-    "uptime": "99.32%",
+    "uptime": "99.33%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -709,16 +709,16 @@
     "url": "peamail.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "down",
-    "uptime": "99.15%",
-    "uptimeDay": "80.30%",
-    "uptimeWeek": "80.41%",
-    "uptimeMonth": "87.99%",
-    "uptimeYear": "98.70%",
+    "status": "up",
+    "uptime": "99.11%",
+    "uptimeDay": "61.63%",
+    "uptimeWeek": "74.97%",
+    "uptimeMonth": "86.74%",
+    "uptimeYear": "98.59%",
     "time": 118,
-    "timeDay": 131,
-    "timeWeek": 130,
-    "timeMonth": 120,
+    "timeDay": 145,
+    "timeWeek": 131,
+    "timeMonth": 121,
     "timeYear": 118,
     "dailyMinutesDown": {
       "2026-01-29": 44,
@@ -741,7 +741,7 @@
       "2026-12-02": 1032,
       "2026-12-01": 119,
       "2026-12-05": 287,
-      "2026-12-06": 4
+      "2026-12-06": 553
     }
   },
   {
