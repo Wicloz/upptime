@@ -13,7 +13,7 @@
     "time": 645,
     "timeDay": 378,
     "timeWeek": 546,
-    "timeMonth": 596,
+    "timeMonth": 590,
     "timeYear": 635,
     "dailyMinutesDown": {
       "2025-12-22": 19,
@@ -63,7 +63,7 @@
     "time": 626,
     "timeDay": 376,
     "timeWeek": 528,
-    "timeMonth": 575,
+    "timeMonth": 568,
     "timeYear": 596,
     "dailyMinutesDown": {
       "2026-01-10": 61,
@@ -101,8 +101,8 @@
     "time": 983,
     "timeDay": 912,
     "timeWeek": 975,
-    "timeMonth": 1052,
-    "timeYear": 1016,
+    "timeMonth": 1037,
+    "timeYear": 1015,
     "dailyMinutesDown": {
       "2025-12-28": 33,
       "2025-12-27": 55,
@@ -150,7 +150,7 @@
     "time": 479,
     "timeDay": 306,
     "timeWeek": 427,
-    "timeMonth": 461,
+    "timeMonth": 460,
     "timeYear": 474,
     "dailyMinutesDown": {
       "2026-01-29": 57,
@@ -186,7 +186,7 @@
     "time": 858,
     "timeDay": 404,
     "timeWeek": 540,
-    "timeMonth": 589,
+    "timeMonth": 568,
     "timeYear": 883,
     "dailyMinutesDown": {
       "2026-01-10": 61,
@@ -226,7 +226,7 @@
     "time": 797,
     "timeDay": 378,
     "timeWeek": 587,
-    "timeMonth": 589,
+    "timeMonth": 584,
     "timeYear": 807,
     "dailyMinutesDown": {
       "2026-01-10": 61,
@@ -265,7 +265,7 @@
     "time": 789,
     "timeDay": 323,
     "timeWeek": 779,
-    "timeMonth": 612,
+    "timeMonth": 594,
     "timeYear": 750,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -301,11 +301,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "91.04%",
+    "uptimeYear": "91.09%",
     "time": 1023,
     "timeDay": 661,
     "timeWeek": 874,
-    "timeMonth": 820,
+    "timeMonth": 811,
     "timeYear": 1062,
     "dailyMinutesDown": {
       "2026-01-15": 342,
@@ -375,7 +375,7 @@
     "time": 909,
     "timeDay": 368,
     "timeWeek": 751,
-    "timeMonth": 675,
+    "timeMonth": 603,
     "timeYear": 907,
     "dailyMinutesDown": {
       "2025-12-20": 38,
@@ -434,7 +434,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/git.wicloz.rocks.ico",
     "slug": "gitea",
     "status": "up",
-    "uptime": "96.28%",
+    "uptime": "96.29%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -442,7 +442,7 @@
     "time": 1139,
     "timeDay": 1379,
     "timeWeek": 1347,
-    "timeMonth": 1441,
+    "timeMonth": 1437,
     "timeYear": 1246,
     "dailyMinutesDown": {
       "2025-12-28": 33,
@@ -488,7 +488,7 @@
     "time": 556,
     "timeDay": 482,
     "timeWeek": 547,
-    "timeMonth": 558,
+    "timeMonth": 557,
     "timeYear": 582,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -523,7 +523,7 @@
     "time": 858,
     "timeDay": 407,
     "timeWeek": 656,
-    "timeMonth": 539,
+    "timeMonth": 537,
     "timeYear": 903,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -565,7 +565,7 @@
     "time": 871,
     "timeDay": 463,
     "timeWeek": 549,
-    "timeMonth": 520,
+    "timeMonth": 504,
     "timeYear": 913,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -599,7 +599,7 @@
     "time": 903,
     "timeDay": 314,
     "timeWeek": 602,
-    "timeMonth": 513,
+    "timeMonth": 512,
     "timeYear": 1007,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -640,7 +640,7 @@
     "time": 902,
     "timeDay": 327,
     "timeWeek": 461,
-    "timeMonth": 507,
+    "timeMonth": 490,
     "timeYear": 958,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -678,7 +678,7 @@
     "time": 118,
     "timeDay": 90,
     "timeWeek": 117,
-    "timeMonth": 124,
+    "timeMonth": 123,
     "timeYear": 118,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -703,12 +703,12 @@
     "url": "peamail.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "98.89%",
-    "uptimeDay": "80.64%",
+    "uptimeDay": "80.57%",
     "uptimeWeek": "75.10%",
-    "uptimeMonth": "80.85%",
-    "uptimeYear": "97.86%",
+    "uptimeMonth": "81.19%",
+    "uptimeYear": "97.85%",
     "time": 117,
     "timeDay": 119,
     "timeWeek": 109,
@@ -744,7 +744,8 @@
       "2026-12-12": 767,
       "2026-12-17": 64,
       "2026-12-16": 828,
-      "2026-12-18": 279
+      "2026-12-18": 279,
+      "2026-12-19": 1
     }
   },
   {
@@ -784,7 +785,7 @@
     "time": 118,
     "timeDay": 90,
     "timeWeek": 118,
-    "timeMonth": 124,
+    "timeMonth": 123,
     "timeYear": 118,
     "dailyMinutesDown": {
       "2026-01-29": 42,
