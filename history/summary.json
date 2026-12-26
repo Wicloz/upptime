@@ -300,7 +300,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "93.05%",
+    "uptimeYear": "93.16%",
     "time": 1024,
     "timeDay": 1066,
     "timeWeek": 883,
@@ -693,15 +693,15 @@
     "url": "peamail.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "98.78%",
-    "uptimeDay": "54.17%",
-    "uptimeWeek": "82.74%",
-    "uptimeMonth": "78.73%",
+    "uptimeDay": "70.97%",
+    "uptimeWeek": "84.13%",
+    "uptimeMonth": "78.77%",
     "uptimeYear": "97.48%",
     "time": 117,
-    "timeDay": 103,
-    "timeWeek": 122,
+    "timeDay": 112,
+    "timeWeek": 125,
     "timeMonth": 122,
     "timeYear": 118,
     "dailyMinutesDown": {
@@ -738,7 +738,7 @@
       "2026-12-19": 354,
       "2026-12-22": 731,
       "2026-12-25": 450,
-      "2026-12-26": 417
+      "2026-12-26": 418
     }
   },
   {
