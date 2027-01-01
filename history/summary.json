@@ -13,7 +13,7 @@
     "time": 644,
     "timeDay": 433,
     "timeWeek": 552,
-    "timeMonth": 605,
+    "timeMonth": 608,
     "timeYear": 634,
     "dailyMinutesDown": {
       "2026-01-04": 55,
@@ -62,7 +62,7 @@
     "time": 628,
     "timeDay": 452,
     "timeWeek": 595,
-    "timeMonth": 584,
+    "timeMonth": 587,
     "timeYear": 588,
     "dailyMinutesDown": {
       "2026-01-10": 61,
@@ -100,7 +100,7 @@
     "time": 990,
     "timeDay": 851,
     "timeWeek": 1171,
-    "timeMonth": 1107,
+    "timeMonth": 1110,
     "timeYear": 1025,
     "dailyMinutesDown": {
       "2026-01-10": 61,
@@ -183,7 +183,7 @@
     "time": 861,
     "timeDay": 383,
     "timeWeek": 611,
-    "timeMonth": 580,
+    "timeMonth": 584,
     "timeYear": 888,
     "dailyMinutesDown": {
       "2026-01-10": 61,
@@ -223,7 +223,7 @@
     "time": 799,
     "timeDay": 312,
     "timeWeek": 590,
-    "timeMonth": 588,
+    "timeMonth": 580,
     "timeYear": 809,
     "dailyMinutesDown": {
       "2026-01-10": 61,
@@ -262,7 +262,7 @@
     "time": 779,
     "timeDay": 331,
     "timeWeek": 555,
-    "timeMonth": 595,
+    "timeMonth": 599,
     "timeYear": 752,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -298,11 +298,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "94.63%",
+    "uptimeYear": "94.73%",
     "time": 1025,
     "timeDay": 1040,
     "timeWeek": 768,
-    "timeMonth": 799,
+    "timeMonth": 802,
     "timeYear": 1069,
     "dailyMinutesDown": {
       "2026-01-15": 342,
@@ -359,7 +359,7 @@
     "time": 904,
     "timeDay": 409,
     "timeWeek": 532,
-    "timeMonth": 601,
+    "timeMonth": 603,
     "timeYear": 906,
     "dailyMinutesDown": {
       "2026-01-05": 20,
@@ -414,15 +414,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/git.wicloz.rocks.ico",
     "slug": "gitea",
     "status": "down",
-    "uptime": "96.17%",
+    "uptime": "96.15%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "74.37%",
-    "uptimeMonth": "94.10%",
-    "uptimeYear": "98.50%",
+    "uptimeWeek": "69.31%",
+    "uptimeMonth": "92.94%",
+    "uptimeYear": "98.40%",
     "time": 1146,
     "timeDay": 267,
     "timeWeek": 1192,
-    "timeMonth": 1429,
+    "timeMonth": 1430,
     "timeYear": 1265,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -450,7 +450,7 @@
       "2026-08-17": 605,
       "2026-09-18": 911,
       "2026-09-17": 511,
-      "2027-01-01": 310,
+      "2027-01-01": 821,
       "2026-12-31": 1440,
       "2026-12-30": 833
     }
@@ -469,7 +469,7 @@
     "time": 560,
     "timeDay": 370,
     "timeWeek": 536,
-    "timeMonth": 579,
+    "timeMonth": 574,
     "timeYear": 585,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -504,7 +504,7 @@
     "time": 849,
     "timeDay": 391,
     "timeWeek": 505,
-    "timeMonth": 557,
+    "timeMonth": 559,
     "timeYear": 907,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -546,7 +546,7 @@
     "time": 871,
     "timeDay": 330,
     "timeWeek": 460,
-    "timeMonth": 501,
+    "timeMonth": 504,
     "timeYear": 913,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -580,7 +580,7 @@
     "time": 901,
     "timeDay": 316,
     "timeWeek": 458,
-    "timeMonth": 516,
+    "timeMonth": 517,
     "timeYear": 1008,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -621,7 +621,7 @@
     "time": 903,
     "timeDay": 305,
     "timeWeek": 506,
-    "timeMonth": 502,
+    "timeMonth": 504,
     "timeYear": 960,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -659,7 +659,7 @@
     "time": 118,
     "timeDay": 91,
     "timeWeek": 109,
-    "timeMonth": 125,
+    "timeMonth": 126,
     "timeYear": 119,
     "dailyMinutesDown": {
       "2026-01-10": 71,
@@ -684,10 +684,10 @@
     "url": "peamail.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "98.66%",
-    "uptimeDay": "26.08%",
-    "uptimeWeek": "69.45%",
+    "uptimeDay": "35.44%",
+    "uptimeWeek": "73.40%",
     "uptimeMonth": "77.10%",
     "uptimeYear": "97.06%",
     "time": 117,
@@ -733,7 +733,7 @@
       "2026-12-27": 142,
       "2026-12-29": 439,
       "2026-12-28": 354,
-      "2027-01-01": 310,
+      "2027-01-01": 311,
       "2026-12-31": 755
     }
   },
